@@ -1,0 +1,29 @@
+# SPDX-FileCopyrightText: 2026 wubingshuazi
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 wubingshuazi | https://github.com/wubingshuazi/agent-pc-lite
+# See NOTICE.md for GNU AGPLv3 section 7 terms. No warranty.
+
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-pc-lite"
+version = "0.1.1"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "wubingshuazi"}]
+description = "Offline background workload recommendations for Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agent-pc-lite = "agent_pc_lite.__main__:main"
+
+[tool.setuptools]
+packages = ["agent_pc_lite"]
+
+[project.urls]
+Repository = "https://github.com/wubingshuazi/agent-pc-lite"
+Issues = "https://github.com/wubingshuazi/agent-pc-lite/issues"
